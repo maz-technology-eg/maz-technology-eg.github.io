@@ -169,6 +169,8 @@ nav.links a.navcta.on{outline:2px solid var(--lime2)}
 .tile .go{margin-top:auto;color:var(--lime);font-weight:900}
 .tile .ar{font-style:normal}[dir=ltr] .tile .ar{display:inline-block;transform:scaleX(-1)}
 .calcwrap{max-width:620px}
+.grid.start{justify-content:flex-start}
+.grid+.note{margin-top:16px}
 section{padding:56px 0}
 @media(max-width:900px){.tiles{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){
